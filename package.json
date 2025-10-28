@@ -1,8 +1,8 @@
 {
-  "name": "docs-rs-mcp",
+  "name": "@iflow-mcp/cargo-doc-mcp",
   "version": "0.1.0",
   "description": "A MCP for cargo doc",
-  "private": true,
+
   "type": "module",
   "license": "MIT",
   "bin": {
